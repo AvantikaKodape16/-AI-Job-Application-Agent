@@ -1,0 +1,51 @@
+# Core dependencies
+python-dotenv==1.0.0
+pydantic==2.5.0
+pydantic-settings==2.1.0
+
+# Database
+sqlalchemy==2.0.23
+psycopg2-binary==2.9.9
+alembic==1.13.0
+
+# LLM & Agent
+langchain==0.1.20
+langgraph==0.0.20
+openai==1.6.1
+anthropic==0.7.1
+
+# Browser automation
+playwright==1.40.0
+browserless==1.0.0
+
+# Web scraping & ATS detection
+beautifulsoup4==4.12.2
+requests==2.31.0
+lxml==4.9.3
+
+# Async
+aiohttp==3.9.1
+asyncio==3.4.3
+
+# Utilities
+python-dateutil==2.8.2
+pytz==2023.3
+uuid6==1.0.3
+validators==0.22.0
+
+# Testing
+pytest==7.4.3
+pytest-asyncio==0.21.1
+pytest-cov==4.1.0
+pytest-mock==3.12.0
+
+# Logging & monitoring
+structlog==23.2.0
+python-json-logger==2.0.7
+
+# Resume/Cover Letter generation
+reportlab==4.0.7
+pypdf==4.0.1
+
+# Type hints
+typing-extensions==4.9.0
